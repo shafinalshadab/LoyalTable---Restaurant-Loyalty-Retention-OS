@@ -1,0 +1,6 @@
+{
+  "name": "LoyalTable - Restaurant Loyalty & Retention OS",
+  "description": "Multi-tenant restaurant loyalty, rewards, automated SMS/email messaging, advanced rule engine, customer segmentation, and retention platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
